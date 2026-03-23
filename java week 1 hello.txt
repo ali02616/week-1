@@ -1,0 +1,146 @@
+1)
+class Main {
+    public static void main(String[] args) {
+        System.out.println("Hello");
+    }
+}
+
+
+
+2) import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+        System.out.print("enter your name");
+        String name = input.nextLine();
+        System.out.println("HELLO" + name + "!");
+    input.close();
+    }
+}               
+
+
+
+
+  // I made a mistake with capital letters.
+     this code asks fro the user`s name and print the hello worlds with the name of user.
+
+3)  import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+     Scanner input = new Scanner(System.in);
+     System.out.print("enter rectangle length");
+     double length = input.nextDouble();
+     System.out.print("enter the height of rectangle");
+     double height = input.nextDouble();
+     double perimeter = 2* (length + height);
+     double area = length * height;
+     System.out.println("perimeter of rectangle:" + perimeter);
+     System.out.println("area of the rectangle:"+ area);
+     input.close();
+    }
+}
+
+
+4)
+     import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+     Scanner input = new Scanner(System.in);
+     System.out.print("enter first numb");
+     double  numb1 = input.nextDouble();
+     System.out.print("enter second numb");
+     double numb2 = input.nextDouble();
+     double average = ( numb1 + numb2 ) / 2;
+     System.out.println("average:" + average);
+     input.close();
+    }
+}
+
+
+5) 
+
+
+ import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+     Scanner input = new Scanner(System.in);
+     int numb1, numb2;
+     System.out.print("enter first numb1");
+     numb1 = input.nextInt();
+     System.out.print("enter second numb2");
+     numb2 = input.nextInt();
+     System.out.println("\nOriginal order:");
+     System.out.println("first:"+ numb1 + ",second:" + numb2);
+     System.out.println("\nReversed order:");
+     System.out.println("first:" + numb2 +", second:" + numb1);
+     input.close();
+    }
+}
+
+
+
+
+6)
+ import java.util.Scanner;
+ import java.time.Year;
+class Main {
+    public static void main(String[] args) {
+     Scanner input = new Scanner(System.in);
+     int age;
+     int currentYear;
+     int birthYear;
+     currentYear = Year.now().getValue();
+     System.out.print("enter your age");
+     age = input.nextInt();
+     birthYear = currentYear - age;
+     System.out.println("you were born in the year:"+ birthYear);
+   
+     input.close();
+    }
+}
+
+
+7)
+import java.util.Scanner;
+import java.time.LocalDate;
+import java.time.temporal.ChronoUnit;
+class Main {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+        int day;
+        int month;
+        int year;
+        System.out.print("Enter your birth day (1-31): ");
+        day = input.nextInt();
+        System.out.print("Enter your birth month (1-12): ");
+        month = input.nextInt();
+        System.out.print("Enter your birth year (e.g., 2000): ");
+        year = input.nextInt();
+        // Store the user's date of birth
+        LocalDate birthDate = LocalDate.of(year, month, day);
+        // Get today's date
+        LocalDate today = LocalDate.now();
+        // Calculate total number of days between birth date and today
+        long daysOld = ChronoUnit.DAYS.between(birthDate, today);
+        System.out.println("You are " + daysOld + " days old.");
+        input.close();
+    }
+}
+
+8)
+
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+           System.out.print("Enter the deposit amount:");
+        double deposit = input.nextDouble();
+        double interestRate = 0.01;
+        double interest = deposit * interestRate;
+        double totalAmount = deposit + interest;
+           System.out.println("interest earned:" + interest);
+           System.out.println("Total amount after 1 year:" + totalAmount);
+        input.close();
+    }
+}
+   
